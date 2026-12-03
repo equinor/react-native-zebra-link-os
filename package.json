@@ -65,7 +65,8 @@
   },
   "resolutions": {
     "@types/react": "17.0.21",
-    "image-size": "^2.0.3"
+    "ws": "^7.5.14",
+    "cross-spawn": "^7.1.0"
   },
   "peerDependencies": {
     "react": "*",
